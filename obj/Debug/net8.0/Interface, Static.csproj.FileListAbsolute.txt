@@ -1,0 +1,14 @@
+C:\Users\mkbab\source\repos\Interface, Static\bin\Debug\net8.0\Interface, Static.exe
+C:\Users\mkbab\source\repos\Interface, Static\bin\Debug\net8.0\Interface, Static.deps.json
+C:\Users\mkbab\source\repos\Interface, Static\bin\Debug\net8.0\Interface, Static.runtimeconfig.json
+C:\Users\mkbab\source\repos\Interface, Static\bin\Debug\net8.0\Interface, Static.dll
+C:\Users\mkbab\source\repos\Interface, Static\bin\Debug\net8.0\Interface, Static.pdb
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.AssemblyInfoInputs.cache
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.AssemblyInfo.cs
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.csproj.CoreCompileInputs.cache
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.dll
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\refint\Interface, Static.dll
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.pdb
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\Interface, Static.genruntimeconfig.cache
+C:\Users\mkbab\source\repos\Interface, Static\obj\Debug\net8.0\ref\Interface, Static.dll
